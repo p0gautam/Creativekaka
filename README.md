@@ -28,6 +28,16 @@ Only a publishable application key is present in source. Never commit service-ro
 
 ## Hosting
 
+### Git-based static deployment
+
+- Framework / preset: **Static / Other**
+- Node version: **20 or newer**
+- Build command: `npm run build`
+- Publish / output directory: `dist`
+- Repository root: `/`
+
+The build needs no third-party packages. It includes directory indexes for clean URLs and `/admin/`. Publish only `dist`, never the repository root: private local credentials and backend source are not website assets. The Supabase backend is already hosted separately.
+
 Serve `senepol-media` as the website document root and configure extensionless routes to their matching HTML files. `serve.py` is a local preview server, not a production deployment service.
 
 Local backups, logs and process files are excluded from Git.

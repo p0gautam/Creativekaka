@@ -1,0 +1,10 @@
+{
+  "name": "creativekaka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Creative Kaka website and private enquiry dashboard",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
