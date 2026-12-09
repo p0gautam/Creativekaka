@@ -1,0 +1,22 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/
+.codex/
+
+# Local runtime output
+*.log
+*.pid
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Historical snapshots (active source is in senepol-media)
+before-*/
+original-before-refinement/
+*.bak

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Media Production — Creative Kaka</title>
+
+<meta content="#FFFFFF" name="theme-color"/>
+<meta content="website" property="og:type"/>
+
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: #FFFFFF;
+        color: #171717;
+        -webkit-font-smoothing: antialiased;
+      }
+    }
+    @keyframes infiniteMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: infiniteMarquee 42s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              50: '#FAF9F6',
+              100: '#FFFFFF',
+              200: '#E9E9F0',
+              300: '#D4D4CA',
+            },
+            accent: '#4338CA',
+            nearblack: '#171717',
+            charcoal: '#121214',
+            muted: '#525252',
+            subtle: '#737373',
+          },
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style>
+:root{--paper:#ffffff;--ink:#171717;--blue:#4338ca}html{scroll-padding-top:100px}body{overflow-x:hidden}section{position:relative}header a:first-child{letter-spacing:-.055em;font-weight:700}.hero-layout{display:grid;grid-template-columns: minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:24px}.hero-art{max-width:440px;width:100%;justify-self:end}.hero-art svg{width:100%;height:auto}.hero-layout h1{letter-spacing:-.06em}.portfolio-controls{display:flex;gap:7px;align-items:center}.portfolio-controls button{width:34px;height:34px;border:1px solid #d4d4ca;background:transparent;color:var(--ink);font-size:17px;cursor:pointer}.portfolio-controls button:hover{background:var(--ink);color:white}#work>div:first-child{gap:10px;align-items:center}#work>div:first-child>span:nth-child(2){margin-left:auto}#work>div:nth-child(2){overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(to right,transparent,black 3%,black 97%,transparent)}#work>div:nth-child(2)::-webkit-scrollbar{display:none}.marquee-track{animation:none!important;padding:0 0 0 24px;gap:20px}.portfolio-art{width:clamp(230px,23vw,340px);border-radius:3px;cursor:zoom-in;isolation:isolate;box-shadow:0 3px 14px #17171712}.portfolio-art img{filter:saturate(.88) contrast(1.04)}.portfolio-art [class*="bg-gradient"]{background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.68) 100%)}.portfolio-art[data-style="poster"] h4{font-size:clamp(20px,2vw,31px);line-height:1.05;letter-spacing:-.045em;max-width:95%;font-weight:600}.portfolio-art[data-style="film"] h4{font-size:18px;letter-spacing:-.025em}.portfolio-art[data-style="film"]:after{content:"";position:absolute;top:12px;bottom:12px;left:12px;right:12px;border:1px solid #ffffff50;pointer-events:none}.service-title{display:flex;gap:15px;align-items:center}.service-mark{color:var(--blue);font-size:24px}.process-mark{font-size:28px;color:var(--blue);display:block;margin-bottom:18px}#approach .grid-cols-2>div{position:relative;padding-top:15px;border-top:2px solid #d4d4ca}#approach .grid-cols-2>div:before{content:"";position:absolute;top:-5px;left:0;width:8px;height:8px;background:var(--blue);border-radius:50%}.phase-line{height:3px;background:#e9e9f0;margin-top:22px}.phase-line i{display:block;height:100%;background:var(--blue)}#pricing .bg-white{box-shadow:0 12px 42px #17171708}#pricing .line-through+span{color:var(--blue);letter-spacing:-.045em}#pricing .flex.items-baseline{flex-wrap:wrap}#portfolio-dialog{border:0;background:#121214;color:white;padding:0;max-width:min(90vw,540px);max-height:90vh}#portfolio-dialog::backdrop{background:#000b}#portfolio-dialog img{max-height:78vh;width:100%;object-fit:contain}#portfolio-dialog button{position:absolute;right:10px;top:10px;background:white;color:black;width:36px;height:36px;border:0;font-size:24px;cursor:pointer}#portfolio-dialog p{padding:12px 18px;font-size:13px}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--blue);outline-offset:3px}@media(max-width:767px){.hero-layout{grid-template-columns:1fr}.hero-art{display:none}.portfolio-art{width:245px}#work>div:first-child{flex-wrap:wrap}#work>div:nth-child(2){mask-image:none}.service-title{gap:10px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style><style>@media(max-width:767px){header>div{height:auto!important;min-height:70px;flex-wrap:wrap;padding-top:15px;padding-bottom:12px;gap:12px}header nav.mobile-nav{display:flex!important;order:3;width:100%;overflow-x:auto;gap:18px;font-size:12px;white-space:nowrap;margin:0}header nav.mobile-nav a{margin:0!important}}</style><style>
+.creative-v3{background:#d9d9d4;isolation:isolate}.creative-v3 img{filter:saturate(.94) contrast(1.05);transition:transform .65s}.creative-v3:hover img{transform:scale(1.04)}.creative-shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,#101b21cc 100%)}.creative-copy{position:absolute;left:8%;right:8%;bottom:7%;color:white}.creative-copy>span:first-child{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}.creative-copy h4{font-size:clamp(24px,2.5vw,37px)!important;line-height:1.02!important;letter-spacing:-.04em;margin:10px 0;font-weight:700!important}.creative-copy p{font-size:12px;line-height:1.5}.creative-cta{display:inline-block;margin-top:18px;padding:8px 12px;background:#fff;color:#171717;font-size:10px;font-weight:700}.design-2 .creative-copy{background:#f5ead8;color:#18242a;bottom:0;left:0;right:0;padding:7%}.design-2 .creative-shade{background:none}.design-2 .creative-cta{background:#18242a;color:white}.design-4 .creative-copy{top:7%;bottom:auto;color:white}.design-4 .creative-shade{background:linear-gradient(180deg,#103b4ca0,transparent 80%)}.design-4 .creative-copy h4{font-family:Georgia,serif;font-weight:400!important}.creative-v3[data-style=film] .creative-copy h4{font-size:22px!important;font-weight:500!important}.film-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:53px;height:53px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:50%;background:#0004;color:white;backdrop-filter:blur(4px)}.portfolio-art[data-style=film]:after{display:none}.journey-steps{position:relative}.journey-steps>div{padding-right:8px}.journey-detail{font-size:11px;color:#4338ca;line-height:1.5;padding-top:10px}.feedback-loop{margin:28px 0 0;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px dashed #4338ca;border-top:none;color:#4338ca;text-align:center}.feedback-loop strong{font-size:13px;font-weight:600}.feedback-loop small,.sales-lane small{display:block;font-size:11px;color:#525252;margin-top:4px}.sales-lane{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px;background:#eeeee8;border-left:2px solid #4338ca}.sales-lane strong{font-size:14px}.sales-flow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:11px}.sales-flow span{background:white;padding:7px 9px}.sales-flow i{color:#4338ca;font-style:normal}@media(min-width:768px){.journey-steps>div:not(:last-child):after{content:'→';position:absolute;right:-17px;top:30px;color:#4338ca;font-size:18px}}@media(max-width:767px){.journey-steps{display:grid!important;grid-template-columns:1fr!important;gap:20px!important}.journey-steps>div{border-top:0!important;border-left:2px solid #d4d4ca;padding:0 0 12px 18px!important}.journey-steps>div:before{left:-5px!important;top:0!important}.sales-lane{align-items:flex-start;flex-direction:column}.feedback-loop{padding:12px 6px}.creative-copy h4{font-size:27px!important}}
+</style><style> .tools-strip{padding:36px 0 42px;border-bottom:1px solid #e9e9f0;overflow:hidden}.tools-window{overflow:hidden;margin-top:26px}.tools-track{display:flex;width:max-content;animation:tools-scroll 38s linear infinite}.tools-set{display:flex;align-items:center;gap:55px;padding-right:55px}.tool-wordmark{display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:20px;font-weight:650;letter-spacing:-.045em;color:#383838}.tool-wordmark .material-symbols-outlined{font-size:23px;color:#4338ca}.tools-window:hover .tools-track,.tools-window:focus-within .tools-track{animation-play-state:paused}@keyframes tools-scroll{to{transform:translateX(-50%)}}.method-system{border-top:1px solid #d9d9d2;padding-top:32px}.method-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:25px}.method-node{position:relative;padding-top:17px;border-top:2px solid #4338ca}.method-node:not(:last-child):after{content:'→';position:absolute;right:-20px;top:-15px;background:#ffffff;color:#4338ca;font-size:19px}.method-node>.material-symbols-outlined{font-size:26px;color:#4338ca;margin-bottom:14px}.method-node h3{font-size:17px;font-weight:650;letter-spacing:-.03em}.method-node p{font-size:13px;color:#525252;line-height:1.65;margin-top:8px}.method-return{display:flex;align-items:center;gap:14px;border-bottom:1px solid #d9d9d2;padding:24px 0;color:#4338ca}.method-return>span{font-size:30px}.method-return p{font-size:14px;font-weight:600}.method-return small{display:block;color:#737373;font-size:12px;font-weight:400;margin-top:4px}.sales-editorial{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;margin-top:44px;padding:36px;background:#efefe9}.sales-eyebrow{font-size:12px;color:#737373;text-transform:uppercase;letter-spacing:.14em}.sales-editorial h3{font-size:27px;line-height:1.25;letter-spacing:-.04em;font-weight:600;margin:12px 0}.sales-editorial p{font-size:14px;color:#525252;line-height:1.7}.sales-pipeline>div{display:flex;gap:15px;padding:14px 0;border-bottom:1px solid #d4d4ca}.sales-pipeline>div:last-child{border:0}.sales-pipeline .material-symbols-outlined{color:#4338ca}.sales-pipeline strong{color:#171717;font-weight:600}.sales-pipeline small{display:block;font-size:12px;margin-top:3px}@media(max-width:767px){.method-path{grid-template-columns:1fr;gap:22px;border-left:2px solid #4338ca;padding-left:22px}.method-node{border:0;padding-top:0}.method-node:not(:last-child):after{content:'↓';left:-31px;right:auto;top:0}.sales-editorial{grid-template-columns:1fr;gap:20px;padding:24px}.tool-wordmark{font-size:17px}.tools-set{gap:32px;padding-right:32px}}@media(prefers-reduced-motion:reduce){.tools-track{animation:none}.tools-window{overflow-x:auto}}</style><style>
+.integration-logo{width:32px;height:32px;object-fit:contain;flex-shrink:0}.tool-wordmark{gap:12px!important;color:#171717!important}.journey6{border-top:1px solid #deded6;border-bottom:1px solid #deded6;padding:36px 0}.journey-layout{display:grid;grid-template-columns:1fr 34px 1.65fr 34px 1fr;align-items:center;gap:10px}.journey6 h3{font-size:23px;letter-spacing:-.045em;font-weight:600;margin:10px 0}.journey6 p{font-size:13px;line-height:1.65;color:#525252}.j-kicker{font-size:11px;color:#737373;letter-spacing:.09em;text-transform:uppercase}.journey-source,.journey-outcome{padding:14px 0}.journey-sales{padding:30px;background:#fff;border:1px solid #e0e0d9}.j-platforms{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}.j-platforms span{font-size:11px;border:1px solid #ddd;padding:6px 8px}.j-arrow,.j-connector{color:#4338ca;font-size:24px;text-align:center}.j-arrow{text-align:left;margin:14px 0}.j-mini{font-size:11px;color:#525252;margin-top:18px;display:flex;align-items:center;gap:7px}.j-mini .material-symbols-outlined{font-size:18px;color:#4338ca}.pipeline6{margin:25px 0 20px 7px;border-left:1px solid #c1cbe9;padding-left:22px}.pipeline6>div{position:relative;padding:0 0 21px}.pipeline6>div:last-child{padding-bottom:0}.pipeline6 i{position:absolute;width:9px;height:9px;border:2px solid #4338ca;background:white;border-radius:50%;left:-27px;top:5px}.pipeline6>div:last-child i{background:#4338ca}.pipeline6 strong,.j-feedback strong{display:block;font-size:14px;font-weight:600}.pipeline6 small,.j-feedback small{display:block;color:#606060;font-size:12px;line-height:1.5;margin-top:4px}.j-sales-note{border-top:1px solid #e9e9f0;padding-top:14px;font-size:11px;color:#606060}.journey-outcome svg{width:100%;max-width:220px;margin-top:22px}.j-feedback{border-top:1px dashed #a3b3eb;margin-top:28px;padding:18px 0 0;display:flex;align-items:center;justify-content:center;gap:16px}.j-feedback>span{font-size:34px;color:#4338ca}.j-feedback strong{color:#4338ca}@media(max-width:850px){.journey-layout{grid-template-columns:1fr;gap:12px}.j-connector{transform:rotate(90deg)}.journey-source,.journey-outcome{padding:12px 0}.journey-sales{padding:22px}.j-feedback{justify-content:flex-start}}</style>
+<style>
+/* ===== Stage 7: Enquiry → Booking flow ===== */
+.flow7{margin-top:8px}
+.flow7-stages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr 1.45fr 1fr;gap:34px;align-items:stretch}
+.flow7-card{position:relative;background:#fff;border:1px solid #e0e0d9;border-radius:6px;padding:26px 24px;display:flex;flex-direction:column;box-shadow:0 10px 30px #1717170a;transition:transform .25s,box-shadow .25s,border-color .25s}
+.flow7-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #17171714;border-color:#c1cbe9}
+.flow7-card:not(:last-child)::after{content:'→';position:absolute;right:-30px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:#4338ca;color:#fff;display:grid;place-items:center;font-size:14px;z-index:2;box-shadow:0 0 0 5px #ffffff}
+.flow7-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.flow7-num{font-family:ui-monospace,monospace;font-size:13px;font-weight:700;color:#4338ca}
+.flow7-tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#737373;font-weight:600;text-align:right}
+.flow7-icon{font-size:30px;color:#4338ca;width:52px;height:52px;display:grid;place-items:center;background:#eef1fd;border-radius:50%;margin-bottom:16px}
+.flow7-card h3{font-size:22px;font-weight:650;letter-spacing:-.04em;color:#171717}
+.flow7-card p{font-size:13.5px;line-height:1.65;color:#525252;margin-top:8px}
+.flow7-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.flow7-chips span{font-size:11px;font-weight:600;padding:6px 9px;background:#f4f4ef;border:1px solid #e9e9f0;border-radius:3px;color:#383838}
+.flow7-chart{width:100%;max-width:200px;margin-top:16px}
+.flow7-crm{background:#121214;border-color:#121214;color:#fff;box-shadow:0 22px 50px #12121430}
+.flow7-crm:hover{border-color:#4338ca}
+.flow7-crm h3{color:#fff}.flow7-crm p{color:#a8a8a8}.flow7-crm .flow7-tag{color:#9aa8e8}.flow7-crm .flow7-num{color:#7d93ff}
+.flow7-crm .flow7-icon{background:#4338ca;color:#fff}
+.flow7-pipe{margin:20px 0 4px 6px;border-left:1px dashed #3d4a7a;padding-left:22px;display:grid;gap:16px}
+.flow7-pipe>div{position:relative}
+.flow7-pipe i{position:absolute;left:-28px;top:4px;width:11px;height:11px;border-radius:50%;background:#121214;border:2px solid #7d93ff}
+.flow7-pipe .is-won i{background:#4338ca;border-color:#4338ca;box-shadow:0 0 0 4px #4338ca4d}
+.flow7-pipe strong{display:block;font-size:14px;font-weight:600;color:#fff}
+.flow7-pipe small{display:block;font-size:12px;color:#9a9a9a;margin-top:2px}
+.flow7-pipe .is-won strong{color:#9fb1ff}
+.flow7-crm .flow7-note{margin-top:auto;padding-top:16px;border-top:1px solid #2a2a30;font-size:11.5px;color:#8a8a8a}
+.flow7-loop{position:relative;height:118px}
+.flow7-loop-line{position:absolute;left:11%;right:11%;top:0;height:58px;border:2px dashed #4338ca;border-top:0;border-radius:0 0 22px 22px}
+.flow7-loop-line::before{content:'';position:absolute;left:-8px;top:-4px;border:7px solid transparent;border-bottom:11px solid #4338ca;border-top:0}
+.flow7-loop-line::after{content:'';position:absolute;right:-6px;top:-5px;width:10px;height:10px;border-radius:50%;background:#4338ca}
+.flow7-loop-label{position:absolute;left:50%;top:58px;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;background:#4338ca;color:#fff;padding:14px 22px;border-radius:6px;width:min(720px,80%);box-shadow:0 14px 34px #4338ca40}
+.flow7-loop-label>span{font-size:30px;animation:spin7 6s linear infinite}
+.flow7-loop-label strong{display:block;font-size:15px;font-weight:650}
+.flow7-loop-label small{display:block;font-size:12px;line-height:1.5;color:#dfe5ff;margin-top:3px}
+@keyframes spin7{to{transform:rotate(-360deg)}}
+.flow7-metrics{margin-top:22px;border:1px solid #e0e0d9;background:#fff;border-radius:6px;padding:22px 24px}
+.flow7-metrics-title{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#737373;font-weight:600;margin-bottom:16px}
+.flow7-metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.flow7-metrics-grid>div{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.flow7-metrics-grid span{grid-row:span 2;color:#4338ca;font-size:24px}
+.flow7-metrics-grid strong{font-size:14px;font-weight:650;color:#171717}
+.flow7-metrics-grid small{font-size:12px;color:#737373}
+@media(max-width:1100px){.flow7-stages{grid-template-columns:1fr 1fr;gap:26px}.flow7-card:not(:last-child)::after{display:none}.flow7-loop{height:auto;margin-top:18px}.flow7-loop-line{display:none}.flow7-loop-label{position:static;transform:none;width:100%}.flow7-metrics-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.flow7-stages{grid-template-columns:1fr;gap:30px}.flow7-card:not(:last-child)::after{display:grid;content:'↓';right:auto;left:50%;top:auto;bottom:-29px;transform:translateX(-50%)}.flow7-metrics-grid{grid-template-columns:1fr}.flow7-loop-label{align-items:flex-start;padding:16px}}
+@media(prefers-reduced-motion:reduce){.flow7-loop-label>span{animation:none}}
+
+/* ===== Stage 7: CRO components ===== */
+.btn-wa{display:inline-flex;align-items:center;gap:8px;border:1px solid #171717;color:#171717;padding:13px 20px;font-size:14px;font-weight:500;border-radius:2px;transition:.2s}
+.btn-wa:hover{background:#171717;color:#fff}
+.btn-wa svg{width:17px;height:17px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:#525252}
+.hero-trust span{display:inline-flex;align-items:center;gap:6px}
+.hero-trust .material-symbols-outlined{font-size:18px;color:#4338ca}
+.hero-fit{margin-top:22px;font-size:12px;color:#737373;letter-spacing:.02em}
+.hero-fit b{color:#171717;font-weight:600}
+.pain7{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.pain7>div{background:#fff;border:1px solid #e9e9f0;border-radius:6px;padding:26px}
+.pain7 .material-symbols-outlined{color:#c2410c;font-size:26px;margin-bottom:12px;display:block}
+.pain7 h3{font-size:18px;font-weight:600;letter-spacing:-.03em;color:#171717}
+.pain7 p{font-size:14px;line-height:1.65;color:#525252;margin-top:8px}
+.pain7-answer{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:22px 26px;border-left:3px solid #4338ca;background:#eef1fd;border-radius:0 6px 6px 0}
+.pain7-answer p{font-size:16px;font-weight:600;color:#171717;letter-spacing:-.02em}
+.pain7-answer a{font-size:14px;font-weight:600;color:#4338ca;white-space:nowrap}
+.cta-band{background:#4338ca;color:#fff}
+.cta-band-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta-band h2{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;max-width:640px}
+.cta-band p{color:#dfe5ff;margin-top:10px;font-size:15px;max-width:600px;line-height:1.6}
+.cta-band .cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.cta-band .btn-light{background:#fff;color:#171717;padding:14px 24px;font-size:14px;font-weight:600;border-radius:2px;transition:.2s}
+.cta-band .btn-light:hover{background:#171717;color:#fff}
+.cta-band .btn-ghost{border:1px solid #ffffff90;color:#fff;padding:14px 22px;font-size:14px;font-weight:500;border-radius:2px;transition:.2s}
+.cta-band .btn-ghost:hover{background:#ffffff1f}
+.price-avg{display:block;font-size:13px;color:#525252;margin-top:6px}
+.price-avg b{color:#4338ca}
+.trust-list{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12px;color:#525252;margin-top:12px}
+.trust-list span{display:inline-flex;align-items:center;gap:5px}
+.trust-list .material-symbols-outlined{font-size:16px;color:#4338ca}
+.next-steps{margin-top:36px;display:grid;gap:16px}
+.next-steps>div{display:flex;gap:14px;align-items:flex-start}
+.next-steps b{flex-shrink:0;width:28px;height:28px;border-radius:50%;border:1px solid #4338ca;color:#9fb1ff;display:grid;place-items:center;font-size:12px;font-weight:600}
+.next-steps p{font-size:14px;color:#d6d3d1;line-height:1.55}
+.next-steps small{display:block;color:#8a8a8a;font-size:12px}
+.form-success{display:none;padding:18px;background:#1d2340;border:1px solid #4338ca;border-radius:3px}
+.form-success.show{display:block}
+.form-success strong{display:block;color:#fff;font-size:15px}
+.form-success p{color:#c7cdf0;font-size:13px;margin-top:6px;line-height:1.55}
+.form-success a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#25d366;color:#0b2b17;font-weight:700;font-size:13px;padding:10px 16px;border-radius:2px}
+.form-micro{font-size:11.5px;color:#8a8a8a;margin-top:10px;display:flex;align-items:center;gap:6px}
+.form-micro .material-symbols-outlined{font-size:15px}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px #0003;transition:transform .2s,opacity .3s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:28px;height:28px}
+.wa-float.is-hidden{opacity:0;pointer-events:none}
+.mobile-cta{display:none}
+@media(max-width:767px){
+.wa-float{display:none}
+.mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fffffff2;backdrop-filter:blur(8px);border-top:1px solid #e9e9f0;transform:translateY(110%);transition:transform .3s}
+.mobile-cta.show{transform:none}
+.mobile-cta a{flex:1;text-align:center;padding:12px 8px;font-size:13px;font-weight:600;border-radius:2px}
+.mobile-cta .m-primary{background:#4338ca;color:#fff}
+.mobile-cta .m-wa{background:#25d366;color:#0b2b17}
+body{padding-bottom:0}
+.pain7{grid-template-columns:1fr}
+.cta-band .cta-actions{width:100%}.cta-band .cta-actions a{flex:1;text-align:center}
+}
+header nav a.is-active{color:#171717}
+.mobile-cta a,.wa-float,.btn-wa,.cta-band a,.form-success a,.pain7-answer a{text-decoration:none}
+</style><style>.service-menu{position:relative;display:inline-block}.service-menu summary{cursor:pointer;display:flex;align-items:center;gap:5px;white-space:nowrap}.service-menu summary:hover{color:#171717}.service-menu-panel{position:absolute;top:100%;left:0;min-width:190px;padding:8px;background:#ffffff;border:1px solid #e9e9f0;box-shadow:0 12px 30px #17171715;z-index:100}.service-menu-panel a{display:block;padding:12px!important;white-space:nowrap;letter-spacing:normal!important;font-weight:500!important}.service-menu-panel a:hover,.service-menu-panel a[aria-current=page]{background:#eef1fd;color:#4338ca}@media(max-width:767px){header nav.mobile-nav{overflow:visible;flex-wrap:wrap}.service-menu-panel{left:0}}</style><meta name="description" content="Brand films, video production, animation, social content and post-production by Creative Kaka. From the first idea to the final frame.">
+<style>
+.home-wrap{max-width:1360px;margin:auto;padding-left:48px;padding-right:48px}.home-section{padding-top:96px;padding-bottom:96px;border-bottom:1px solid #e9e9f0}.eyebrow{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#737373;margin-bottom:24px}.home-hero{padding-top:104px;padding-bottom:92px;grid-template-columns:1.35fr 1fr;gap:72px}.home-hero h1{font-size:clamp(40px,4.5vw,66px);font-weight:500;line-height:1.08;letter-spacing:-.06em}.home-hero h1 span{color:#4338ca}.home-intro{max-width:610px;font-size:18px;line-height:1.8;color:#525252;margin-top:28px}.home-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.home-button{display:inline-flex;justify-content:center;align-items:center;padding:14px 22px;font-size:14px;font-weight:600;background:#4338ca;color:white;border:1px solid #4338ca;border-radius:2px;transition:background .2s}.home-button:hover{background:#171717;border-color:#171717}.home-button.secondary{background:transparent;color:#171717;border-color:#d4d4ca}.home-button.secondary:hover{background:#efefe9}.home-system{padding:30px;background:#efefe9;border:1px solid #deded6}.system-top{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#737373;letter-spacing:.1em}.system-top span:last-child{color:#4338ca}.system-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.system-tile{padding:24px 16px;background:#fff;border:1px solid #deded6}.system-tile .material-symbols-outlined{display:block;font-size:30px;color:#4338ca;margin-bottom:18px}.system-tile strong{font-size:17px;font-weight:600}.system-tile small{display:block;color:#737373;font-size:12px;margin-top:7px}.system-line{width:1px;height:28px;background:#4338ca;margin:auto}.system-center{text-align:center;background:#4338ca;color:white;padding:24px 12px}.system-center strong{display:block;font-size:19px;font-weight:500;letter-spacing:-.03em}.system-center small{display:block;font-size:12px;color:#dfe5ff;margin-top:8px}.system-outcome{display:flex;justify-content:space-around;gap:12px;font-size:14px;font-weight:600;background:#fff;border:1px solid #deded6;padding:18px}.home-heading{font-size:clamp(30px,3.2vw,44px);font-weight:500;line-height:1.15;letter-spacing:-.045em}.section-top{display:flex;justify-content:space-between;gap:36px;align-items:end;margin-bottom:44px}.section-top p{max-width:410px;color:#525252;font-size:16px;line-height:1.7}.industry-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.industry-card{background:#fff;border:1px solid #e9e9f0;padding:36px;display:flex;flex-direction:column;align-items:start}.industry-card>.material-symbols-outlined{font-size:36px;color:#4338ca;margin-bottom:32px}.industry-card h3{font-size:30px;letter-spacing:-.04em;font-weight:500}.industry-card p{font-size:16px;line-height:1.75;color:#525252;margin:16px 0 24px}.industry-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}.industry-tags span{border:1px solid #e9e9f0;font-size:12px;color:#525252;padding:6px 10px}.industry-card .home-button{margin-top:auto}.home-capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}.home-capability{padding:28px 0;border-top:1px solid #d4d4ca}.home-capability .material-symbols-outlined{color:#4338ca;font-size:26px}.home-capability h3{font-size:20px;font-weight:500;letter-spacing:-.03em;margin:16px 0 10px}.home-capability p{font-size:15px;color:#525252;line-height:1.8}.home-method{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}.home-method article{border-top:2px solid #4338ca;padding-top:22px}.home-method h3{font-size:19px;font-weight:600;letter-spacing:-.03em}.home-method p{font-size:15px;color:#525252;line-height:1.8;margin-top:12px}.home-note{margin-top:32px;padding:20px 24px;background:#eef1fd;color:#4338ca;font-size:15px;line-height:1.7}.home-about{display:grid;grid-template-columns:1fr 1fr;gap:80px}.home-about p{color:#525252;font-size:17px;line-height:1.9}.home-about p+p{margin-top:18px}
+@media(max-width:1000px){.home-hero{grid-template-columns:1fr;gap:40px}.home-system{max-width:600px;width:100%}.home-method{grid-template-columns:1fr 1fr}.home-capabilities{grid-template-columns:1fr 1fr}.section-top{align-items:start;flex-direction:column;gap:20px}.home-about{gap:36px}}
+@media(max-width:767px){.home-wrap{padding-left:24px;padding-right:24px}.home-section{padding-top:64px;padding-bottom:64px}.home-hero{padding-top:64px;padding-bottom:56px}.industry-grid,.home-about{grid-template-columns:1fr}.industry-card{padding:28px}.home-hero h1{font-size:42px}.home-system{padding:20px}.home-intro{font-size:17px}.home-capabilities,.home-method{grid-template-columns:1fr}.home-actions a{flex:1}.system-tile{padding:20px 12px}.system-tile strong{font-size:15px}}
+</style><link rel="stylesheet" href="/site.css"/><link rel="stylesheet" href="/royal.css"/><link rel="stylesheet" href="/production.css"><link rel="canonical" href="https://creativekaka.com/media-production"><link rel="stylesheet" href="/legal.css"><style>
+.production-content .mp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.production-content .mp-card{border:1px solid #e9e6f3;border-radius:16px;padding:24px}
+.production-content .mp-card h3{font-size:21px;margin-bottom:10px}
+.production-content .mp-card p{color:#626272;line-height:1.75;font-size:14px}
+.production-content .mp-card small{display:block;margin-top:14px;font-size:12px;color:#4338ca;font-weight:600}
+.production-content .step small{display:block;margin-top:14px;font-size:12px;color:#4338ca;font-weight:600}
+.production-content .process.five{grid-template-columns:repeat(5,1fr)}
+.production-content .mp-note{margin-top:22px;font-size:14px;color:#626272}
+.production-content .mp-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.production-content .mp-box{border:1px solid #e9e6f3;border-radius:16px;padding:28px}
+.production-content .mp-box h3{font-size:23px;margin-bottom:16px}
+.production-content .mp-box ul{list-style:none;margin:0;padding:0}
+.production-content .mp-box li{padding:11px 0;border-top:1px solid #f0eef6;color:#3f3f4c;font-size:15px;line-height:1.6;display:flex;gap:10px}
+.production-content .mp-box li:before{content:'';flex:0 0 7px;height:7px;border-radius:50%;background:#4338ca;margin-top:9px}
+.production-content .mp-box li b{font-weight:600;color:#171724}
+.production-content .mp-box p{font-size:13px;color:#737080;margin-top:14px}
+.production-content .mp-faq{margin-top:28px;border-top:1px solid #e9e6f3}
+.production-content .mp-faq details{border-bottom:1px solid #e9e6f3}
+.production-content .mp-faq summary{padding:22px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:18px;font-weight:500;color:#171724}
+.production-content .mp-faq summary::-webkit-details-marker{display:none}
+.production-content .mp-faq summary::after{content:'+';color:#4338ca;font-size:22px}
+.production-content .mp-faq details[open] summary::after{content:'−'}
+.production-content .mp-faq p{padding:0 0 22px;color:#626272;line-height:1.8;max-width:760px}
+.production-content .mp-group{margin-top:40px}
+.production-content .mp-group-head{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid #e9e6f3}
+.production-content .mp-group-head h3{font-size:26px}
+.production-content .mp-group .mp-cards{margin-top:20px}
+.production-content .mp-chips{display:flex;flex-wrap:wrap;gap:8px}
+.production-content .mp-chips span,.production-content .mp-trio span{font-size:12px;font-weight:600;color:#4338ca;background:#eef1fd;padding:6px 11px;border-radius:50px}
+.production-content .mp-trio{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.production-content .mp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.production-content .mp-stats div{border:1px solid #e9e6f3;border-radius:14px;padding:18px}
+.production-content .mp-stats b{display:block;font-size:24px;font-weight:500;letter-spacing:-.03em;color:#171724}
+.production-content .mp-stats small{display:block;margin-top:6px;font-size:12px;line-height:1.5;color:#737080}
+.production-content .mp-quote-wrap{padding-top:20px;padding-bottom:20px}
+.production-content .mp-quote{margin:0;padding:48px 40px;border-radius:18px;background:#f5f4f9;font-size:clamp(28px,3.4vw,44px);font-weight:500;letter-spacing:-.04em;line-height:1.2;color:#171724}
+.production-content .mp-quote span{display:block;margin-top:12px;font-size:clamp(17px,1.6vw,21px);letter-spacing:-.01em;font-weight:400;color:#626272}
+.production-content .mp-list{border-top:1px solid #e9e6f3}
+.production-content .mp-list div{display:grid;grid-template-columns:220px 1fr auto;gap:24px;align-items:baseline;padding:20px 0;border-bottom:1px solid #e9e6f3}
+.production-content .mp-list b{font-size:17px;font-weight:600;color:#171724}
+.production-content .mp-list span{color:#4a4a58;line-height:1.7}
+.production-content .mp-list small{font-size:12px;color:#4338ca;font-weight:600;white-space:nowrap}
+@media(max-width:1000px){.production-content .process.five{grid-template-columns:1fr 1fr}.production-content .mp-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.production-content .process.five,.production-content .mp-cards,.production-content .mp-cols,.production-content .mp-stats{grid-template-columns:1fr}.production-content .mp-list div{grid-template-columns:1fr;gap:6px}.production-content .mp-quote{padding:30px 22px}.production-content .mp-box{padding:22px}.production-content .mp-faq summary{font-size:16px}}
+</style><style>.footer-fit{margin-top:6px;font-size:13px;opacity:.75}.focus-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#4338ca;background:#eef1fd;padding:5px 9px;border-radius:3px;margin-bottom:10px}</style><link rel="stylesheet" href="/commercial-reel.css"><link rel="icon" type="image/png" href="/assets/creative-kaka-favicon.png?v=1"></head>
+<body class="production-page"><header class="site-header"><div class="nav-shell"><a class="brand" href="/" aria-label="Creative Kaka home">Creative Kaka</a><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/">Home</a><details class="service-menu"><summary>Services</summary><div class="service-menu-panel"><a href="/travel" >Tours &amp; Travel</a><a href="/real-estate" >Real Estate</a><a href="/media-production" aria-current="page">Media Production</a></div></details><a href="/media-production" aria-current="page">Media Production</a><a href="/about">About Us</a><a class="nav-cta mobile-nav-contact" href="#contact">Talk to Us</a></nav><a class="nav-cta" href="#contact">Talk to Us</a><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button></div></header><main id="home" class="production-content"><section class="hero production-hero hero-layout"><div class="eyebrow"> Creative Kaka / Media Production</div><h1>Good stories.<br>Better frames<span style="color:var(--blue)">.</span></h1><div class="herofoot"><p>Ad films, brand films, property walkthroughs, reels and photography for businesses. Led by Raj Yadav, with over 20 years in branding and video production.</p><a class="pill" href="#services">See what we make</a></div><div class="frame heroimage"><img src="/assets/production-1.jpg" alt="Cinematic portrait in sculptural architecture"><div class="over"><small>Creative Kaka / Visual explorations</small><small>Films · Content · Post-production</small></div></div></section><section class="commercial-reel" id="commercial-reel" aria-labelledby="reel-title"><div class="reel-heading"><div><p class="eyebrow">Commercial production / Every format</p><h2 id="reel-title">Built for the feed.<br>Made for the big picture.</h2></div><div class="reel-description"><p>Doctor introductions, traveler-led UGC and real estate films. Commercial content shaped for Reels, ads and the wider screen.</p><div class="reel-controls"><button type="button" class="reel-prev" aria-label="Previous concepts">←</button><button type="button" class="reel-toggle" aria-pressed="false">Pause motion</button><button type="button" class="reel-next" aria-label="Next concepts">→</button></div></div></div><div class="reel-window" tabindex="0" role="region" aria-label="Commercial visual concepts. Use left and right arrow keys to browse."><div class="reel-track"><div class="reel-group"><article class="reel-card reel-portrait"><img src="/assets/commercial-doctor.png" alt="Illustrative doctor introduction in a modern clinic" loading="lazy" decoding="async"><div class="reel-top"><span>Doctors / Introduction Reels</span><span>9:16</span></div><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><div class="reel-caption"><h3>Expertise. A human voice.</h3><span>Commercial visual concept</span></div></article><article class="reel-card reel-landscape"><img src="/assets/commercial-property.png" alt="Illustrative luxury villa commercial at blue hour" loading="lazy" decoding="async"><div class="reel-top"><span>Real Estate / Property Films</span><span>16:9</span></div><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><div class="reel-caption"><h3>Spaces worth exploring.</h3><span>Commercial visual concept</span></div></article><article class="reel-card reel-portrait"><img src="/assets/commercial-travelers.png" alt="Illustrative travelers enjoying an alpine lake viewpoint" loading="lazy" decoding="async"><div class="reel-top"><span>Travelers / UGC Reels</span><span>9:16</span></div><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><div class="reel-caption"><h3>Stories from the journey.</h3><span>Commercial visual concept</span></div></article><article class="reel-card reel-portrait"><img src="/assets/estate-editorial.jpg" alt="Illustrative residential development for a property tour" loading="lazy" decoding="async"><div class="reel-top"><span>Real Estate / Vertical Tours</span><span>9:16</span></div><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><div class="reel-caption"><h3>A closer look at home.</h3><span>Commercial visual concept</span></div></article><article class="reel-card reel-landscape"><img src="/assets/travel-editorial.jpg" alt="Illustrative tropical coastline for a destination film" loading="lazy" decoding="async"><div class="reel-top"><span>Travel / Destination Films</span><span>16:9</span></div><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><div class="reel-caption"><h3>Make the destination felt.</h3><span>Commercial visual concept</span></div></article></div></div></div><p class="reel-note">Illustrative shoot concepts, including AI-generated imagery. Video icons indicate formats; these are still previews, not playable films.</p></section><section id="about" class="wrap split reveal"><div class="eyebrow">Who we are</div><div><p class="lead">Hi. We’re a small production team that likes simple, honest work.</p><p class="copy">Our work is led by Raj Yadav, who has spent over 20 years in branding and video production. Around him is a trusted group of writers, directors, camera operators, editors, motion designers and voice-over artists. We bring in the right people for each project and budget. Because we also run ad campaigns, every video is planned for where it will be shown: Instagram, YouTube, Meta ads or your website.</p><div class="mp-trio"><span>Plain talk</span><span>Good craft</span><span>On time</span></div><div class="mp-stats"><div><b>20+</b><small>Years of Raj’s branding &amp; production experience</small></div><div><b>Script to screen</b><small>Writing, shoot, edit and delivery in one place</small></div><div><b>3</b><small>Industries we know well: travel, real estate, clinics</small></div></div></div></section><div class="strip" aria-hidden="true"><div class="track">Ideas <span>✳</span> Films <span>✳</span> People <span>✳</span> Stories <span>✳</span> Ideas <span>✳</span> Films <span>✳</span> People <span>✳</span> Stories <span>✳</span>&nbsp;</div></div><section id="work" class="wrap dark"><div class="sectiontop reveal"><div><div class="eyebrow">Concept work</div><h2>The look<br>we aim for.</h2></div><p class="copy">Sample frames that show the style and quality we work towards.</p></div><div class="grid"><article class="work reveal"><div class="frame"><img loading="lazy" src="/assets/production-2.jpg" alt="Dancer in red fabric in a desert"></div><div class="meta"><div><h3>In motion</h3><small>Brand film / Concept</small></div></div></article><article class="work reveal"><div class="frame"><img loading="lazy" src="/assets/production-3.jpg" alt="Blue bottle in architectural orange setting"></div><div class="meta"><div><h3>Objects of desire</h3><small>Product campaign / Concept</small></div></div></article><article class="work reveal"><div class="frame"><img loading="lazy" src="/assets/production-4.jpg" alt="Editorial fashion portrait"></div><div class="meta"><div><h3>Between the lines</h3><small>Editorial / Concept</small></div></div></article><article class="work reveal"><div class="frame"><img loading="lazy" src="/assets/production-5.jpg" alt="Film crew working with cinema camera"></div><div class="meta"><div><h3>Behind the frame</h3><small>Production / Concept</small></div></div></article></div><p class="caption">Illustrative concept imagery — not commissioned client work.</p></section><section id="services" class="wrap"><div class="sectiontop"><div><div class="eyebrow">What we make</div><h2>Videos and photos<br>for real business use.</h2></div><p class="copy">Each piece is planned for where it will be seen: an ad, a reel, your website or a sales meeting.</p></div>
+<div class="mp-group"><div class="mp-group-head"><h3>Live action</h3><div class="mp-chips"><span>Ad films</span><span>Brand films</span><span>Reels</span><span>Walkthroughs</span><span>Testimonials</span><span>Photography</span></div></div><div class="mp-cards">
+<article class="mp-card"><h3>Ad films</h3><p>15–60 second videos made for Meta and YouTube ads, with a strong opening, a clear message and a call to action.</p><small>Delivered in 9:16, 1:1 and 16:9</small></article>
+<article class="mp-card"><h3>Brand &amp; company films</h3><p>1–3 minute films about your business, your team and what you do. For your website, YouTube and presentations.</p><small>Good for: trust and first impressions</small></article>
+<article class="mp-card"><h3>Reels &amp; social content</h3><p>Short videos for Instagram and YouTube Shorts, shot in one go so you have content for several weeks.</p><small>Good for: a steady social presence</small></article>
+<article class="mp-card"><h3>Real estate videos</h3><p>Project walkthroughs, sample flat tours, location and connectivity videos, and drone shots where permitted.</p><small>Good for: ads and site visit follow-up</small></article>
+<article class="mp-card"><h3>Travel &amp; destination videos</h3><p>Package promos, destination films and traveller-style videos. Shot on location or edited from your footage and licensed stock.</p><small>Good for: travel ads and reels</small></article>
+<article class="mp-card"><h3>Clinic videos</h3><p>Doctor introductions, treatment explainers and clinic tours. Patient stories are filmed only with written consent.</p><small>Good for: building patient trust</small></article>
+<article class="mp-card"><h3>Photography</h3><p>Product, property, team and clinic photos for your website, ads and social pages.</p><small>Edited and ready to use</small></article>
+</div></div>
+<div class="mp-group"><div class="mp-group-head"><h3>Animation &amp; post-production</h3><div class="mp-chips"><span>2D animation</span><span>Motion graphics</span><span>Explainers</span><span>Logo animation</span><span>Editing</span><span>Subtitles</span><span>Colour</span></div></div><div class="mp-cards">
+<article class="mp-card"><h3>Animation &amp; motion graphics</h3><p>Explainer videos, logo animations, text-based ads and titles when filming isn't practical.</p><small>No shoot needed</small></article>
+<article class="mp-card"><h3>Editing only</h3><p>Already have footage? We edit it, add music, subtitles, voice-over and colour correction.</p><small>Good for: phone or old footage</small></article>
+<article class="mp-card"><h3>Ad versions &amp; resizes</h3><p>One video turned into short cut-downs, different sizes and language subtitles, so you can test more ads.</p><small>Good for: ad testing</small></article>
+</div></div></section>
+<section class="wrap mp-quote-wrap"><blockquote class="mp-quote">Every business has a story.<br><span>We help you tell it clearly, in the few seconds people give you.</span></blockquote></section><section class="wrap" id="briefs"><div class="sectiontop"><div><div class="eyebrow">Example briefs</div><h2>What a project<br>can look like.</h2></div><p class="copy">Typical requests from the businesses we work with. These are examples to help you plan, not client work.</p></div><div class="mp-list">
+<div><b>Travel company</b><span>Kashmir package launch: 1 ad film (30 sec) + 6 reels, shot over 2 days on location.</span><small>Live action</small></div>
+<div><b>Tour operator</b><span>Destination reels from your own trip footage, edited with music, text and subtitles.</span><small>Editing</small></div>
+<div><b>Real estate developer</b><span>Sample flat walkthrough, location and connectivity film, and drone shots of the site.</span><small>Live action</small></div>
+<div><b>Real estate project</b><span>Animated floor plan and amenities explainer for ads and the sales office screen.</span><small>Animation</small></div>
+<div><b>Dental clinic</b><span>Doctor introduction (60 sec), 3 treatment explainers and a clinic tour.</span><small>Live action</small></div>
+<div><b>Hair clinic</b><span>Before-and-after style reels and patient stories, filmed with written consent.</span><small>Live action</small></div>
+<div><b>Any business</b><span>One brand film cut into 15 sec, 30 sec and 60 sec ad versions in three sizes.</span><small>Ad versions</small></div>
+</div></section><section class="wrap" id="approach"><div class="eyebrow">How a project runs</div><h2 style="margin-top:24px">From brief<br>to final files.</h2><div class="process five">
+<div class="step"><b>01 /</b><h3>Brief</h3><p>A call to understand what the video is for, where it will run, your timeline and budget.</p><small>Day 1</small></div>
+<div class="step"><b>02 /</b><h3>Quote &amp; script</h3><p>You get an itemised quote. Once approved, we write the script or storyboard and plan the shoot.</p><small>Usually 3–5 days</small></div>
+<div class="step"><b>03 /</b><h3>Shoot</h3><p>Most ad films and reels need one shoot day. Bigger films may need more days or locations.</p><small>Usually 1–2 days</small></div>
+<div class="step"><b>04 /</b><h3>Edit &amp; changes</h3><p>We share a first cut, then make your changes. The number of revision rounds is written in the quote.</p><small>Usually 5–10 days</small></div>
+<div class="step"><b>05 /</b><h3>Delivery</h3><p>Final files in every size you need, ready to upload or use in ads.</p><small>Ready to post</small></div>
+</div><p class="mp-note">Most projects take 2–4 weeks from brief to delivery. Urgent work is possible depending on the schedule.</p></section>
+<section class="wrap" id="costs"><div class="eyebrow">Good to know</div><h2 style="margin-top:24px">What affects the cost,<br>and what you get.</h2><div class="mp-cols">
+<div class="mp-box"><h3>What affects the cost</h3><ul>
+<li><span><b>Length and number of videos.</b> One 30-second ad costs less than a set of ten reels.</span></li>
+<li><span><b>Shoot days and locations.</b> Travel and stay outside the city are added to the quote.</span></li>
+<li><span><b>People on screen.</b> Models, actors and voice-over artists.</span></li>
+<li><span><b>Equipment.</b> Drone, studio, lighting or special camera hire.</span></li>
+<li><span><b>Animation and graphics.</b> More detail takes more time.</span></li>
+<li><span><b>Music.</b> Licensed tracks for ads and commercial use.</span></li>
+</ul><p>You get an itemised quote before any work starts.</p></div>
+<div class="mp-box"><h3>What you get</h3><ul>
+<li><span><b>Vertical 9:16</b> for Reels, Shorts and Stories.</span></li>
+<li><span><b>Square 1:1 and 4:5</b> for Instagram and Facebook feeds.</span></li>
+<li><span><b>Wide 16:9</b> for YouTube, your website and presentations.</span></li>
+<li><span><b>Subtitles</b> burned in or as a separate file.</span></li>
+<li><span><b>Short cut-downs</b> of longer films for ads, if included in the quote.</span></li>
+<li><span><b>Usage rights</b> for the final videos, agreed in the quote. Raw footage on request.</span></li>
+</ul></div>
+</div></section>
+<section class="wrap" id="prepare"><div class="eyebrow">Before the shoot</div><h2 style="margin-top:24px">What we need<br>from you.</h2><div class="mp-cards">
+<article class="mp-card"><h3>Your brand basics</h3><p>Logo, brand colours and fonts, and any videos or ads you liked or disliked.</p></article>
+<article class="mp-card"><h3>The key message</h3><p>Your offer, price or package, and the one thing viewers should remember.</p></article>
+<article class="mp-card"><h3>Location and people</h3><p>Access to the site, office or clinic, and the people who will appear on camera.</p></article>
+</div></section><section id="people" class="wrap crew reveal"><div class="frame"><img loading="lazy" src="/assets/production-6.jpg" alt="Illustrative film production collaborators"></div><div><div class="eyebrow">The collaborators</div><h2 style="margin-top:24px">Good work<br>takes good<br>people.</h2><p class="copy">Big crews aren’t always better. We put together the right people for each project and budget, so you pay for what the video needs.</p><div class="mp-chips" style="margin-top:20px"><span>Director</span><span>Scriptwriter</span><span>Camera operator</span><span>Drone pilot</span><span>Editor</span><span>Colourist</span><span>Motion designer</span><span>Sound &amp; music</span><span>Voice-over artist</span><span>Models &amp; actors</span></div><p style="font-size:11px;color:#737373;margin-top:15px">Illustrative studio imagery.</p></div></section><section class="wrap" id="faq"><div class="eyebrow">Questions</div><h2 style="margin-top:24px">Frequently asked<br>questions.</h2><div class="mp-faq">
+<details><summary>Can we hire you only for video, without ads?</summary><p>Yes. Media production is a separate service. If you also run ads with us, we plan the videos around your campaigns.</p></details>
+<details><summary>Can you edit footage we already have?</summary><p>Yes. Send us your clips, including phone footage, and we will edit, add music, subtitles and colour correction.</p></details>
+<details><summary>How many changes can we ask for?</summary><p>The number of revision rounds is written in the quote before we start, so there are no surprises later.</p></details>
+<details><summary>Who owns the final video?</summary><p>Usage rights for the final videos are agreed in the quote. Raw footage can be shared on request.</p></details>
+<details><summary>Do you travel for shoots?</summary><p>Yes. Travel and stay costs are added to the quote, so you see them before you approve.</p></details>
+<details><summary>How much does a video cost?</summary><p>It depends on length, shoot days, locations, people on screen and equipment. Tell us what you need and your budget, and we will suggest what is possible within it.</p></details>
+</div></section><section class="w-full bg-[#121214] text-white py-24 md:py-32" id="contact">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+<!-- Left Column -->
+<div class="lg:col-span-5 flex flex-col justify-between">
+<div>
+<span class="block text-xs uppercase tracking-[0.2em] font-mono text-stone-400 mb-4">Start a conversation</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-white leading-tight">
+                Let’s make something worth watching.
+              </h2>
+<p class="text-stone-400 text-base md:text-lg mt-6 leading-relaxed">
+                Have a brief, a half-formed idea or a story that needs telling? Tell us what you have in mind, where it will be seen and when you need it.
+              </p>
+<div class="next-steps">
+<span class="block text-xs uppercase tracking-[0.2em] font-mono text-stone-500">What happens next</span>
+<div><b>1</b><p>We get to know your brief.<small>Your audience, formats, timeline and production needs.</small></p></div>
+<div><b>2</b><p>We discuss the creative approach.<small>The story, visual direction and what it takes to bring it to life.</small></p></div>
+<div><b>3</b><p>You receive a clear scope and proposal.<small>Deliverables, production schedule and costs before we begin.</small></p></div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-stone-800 space-y-4 text-sm text-stone-400">
+
+<div>
+<span class="block text-xs uppercase font-mono text-stone-500">WhatsApp</span>
+<a class="text-white hover:text-[#4338CA] transition" href="https://wa.me/917073059882">+91 70730 59882</a>
+</div>
+</div>
+</div>
+<!-- Right Column: Enquiry Form -->
+<div class="lg:col-span-7 bg-[#17171a] p-8 md:p-10 border border-stone-800 rounded-sm">
+<form id="contact-form" class="enquiry-form service-form" data-context="media production"><div><h3 class="form-heading">Tell us about your production</h3><p class="form-description">Share the format, timing and idea. We’ll discuss the right production approach.</p></div><div class="form-row"><div class="field"><label for="name">Name *</label><input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name" maxlength="160"></div><div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" placeholder="Your mobile number" required autocomplete="tel" inputmode="tel" maxlength="22"></div></div><div class="field"><label for="company">Company name</label><input id="company" name="company" type="text" placeholder="Your company" autocomplete="organization" maxlength="160"></div><div class="form-row"><div class="field"><label for="production_type">What do you need? *</label><select id="production_type" name="production_type" required><option value="">Select a format</option><option>Ad film for Meta / YouTube</option><option>Brand or company film</option><option>Reels &amp; social content</option><option>Real estate walkthrough</option><option>Travel / destination video</option><option>Clinic video</option><option>Photography</option><option>Animation &amp; motion graphics</option><option>Editing only</option><option>Other / Not sure yet</option></select></div><div class="field"><label for="timeline">Ideal delivery date (optional)</label><input id="timeline" name="timeline" type="text" maxlength="120" placeholder="e.g. Next month"></div></div><div class="field"><label for="prod_budget">Approximate budget</label><select id="prod_budget" name="prod_budget"><option value="">Select</option><option>Under ₹25,000</option><option>₹25,000 – ₹1 lakh</option><option>₹1 lakh – ₹3 lakh</option><option>Above ₹3 lakh</option><option>Not sure yet</option></select></div><div class="field"><label for="message">Tell us about your project *</label><textarea id="message" name="message" rows="4" maxlength="2500" placeholder="Your idea, audience, intended platforms and any production requirements." required></textarea></div><input id="utm_source" name="utm_source" type="hidden"><input id="utm_medium" name="utm_medium" type="hidden"><input id="utm_campaign" name="utm_campaign" type="hidden"><input id="utm_content" name="utm_content" type="hidden"><input id="gclid" name="gclid" type="hidden"><input id="fbclid" name="fbclid" type="hidden"><button class="form-submit" type="submit">Submit</button><p class="form-notice">Continue on WhatsApp to send your enquiry. Your details are used to respond to your request. <a href="/privacy-policy">Privacy Policy</a>.</p><div class="form-success" id="form-confirm" role="status" aria-live="polite" tabindex="-1"><strong>Your enquiry is ready.</strong><p>Send it on WhatsApp to start the conversation with our team.</p><a id="form-wa" href="https://wa.me/917073059882" target="_blank" rel="noopener">Continue on WhatsApp</a></div></form>
+</div>
+</div>
+<!-- FOOTER BAR -->
+<footer class="site-footer"><div><a class="footer-brand" href="/">Creative Kaka</a><p>Paid media &amp; media production.</p><p class="footer-fit">We work with tour &amp; travel companies, real estate businesses and clinics.</p></div><div class="footer-links"><a href="/">Home</a><a href="/travel">Tours &amp; Travel</a><a href="/real-estate">Real Estate</a><a href="/media-production">Media Production</a><a href="/about">About Us</a><a href="/contact">Contact Us</a></div><details class="privacy-note"><summary>About your enquiry details</summary><p>This form prepares a WhatsApp message. Details are sent to Creative Kaka when you send the message in WhatsApp. We use the information to respond to your enquiry.</p></details></footer><div class="legal-links" aria-label="Policies"><a href="/privacy-policy">Privacy Policy</a><a href="/cookie-policy">Cookies & Storage</a><a href="/terms-of-use">Terms of Use</a><a href="/disclaimer">Disclaimer</a><a href="/cancellation-refund-policy">Cancellation & Refunds</a><a href="/contact">Contact Creative Kaka</a></div>
+</div>
+</section>
+</main>
+
+<a aria-label="Chat with Creative Kaka on WhatsApp" class="wa-float is-hidden" data-cta="float_whatsapp" href="https://wa.me/917073059882?text=Hi%20Creative%20Kaka%2C%20I%27d%20like%20to%20discuss%20a%20media%20production%20project." rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"></path></svg></a>
+<div aria-label="Quick contact" class="mobile-cta"><a class="m-primary" data-cta="mobile_book_call" href="#contact">Book Free Call</a><a class="m-wa" data-cta="mobile_whatsapp" href="https://wa.me/917073059882?text=Hi%20Creative%20Kaka%2C%20I%27d%20like%20to%20discuss%20a%20media%20production%20project." rel="noopener" target="_blank">WhatsApp</a></div>
+<script>
+/* Stage 7 CRO: CTA tracking, UTM capture, form → WhatsApp fallback, sticky CTAs, active nav */
+(()=>{
+window.dataLayer=window.dataLayer||[];
+const track=(event,data)=>{try{window.dataLayer.push(Object.assign({event},data||{}))}catch(e){}};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-cta]');if(a)track('cta_click',{cta_id:a.dataset.cta,cta_href:a.getAttribute('href')})});
+// UTM / click-id capture (persists for the session)
+const params=new URLSearchParams(location.search),keys=['utm_source','utm_medium','utm_campaign','utm_content','gclid','fbclid'];
+keys.forEach(k=>{let v=params.get(k);try{if(v)sessionStorage.setItem(k,v);else v=sessionStorage.getItem(k)}catch(e){}const el=document.getElementById(k);if(el&&v)el.value=v});
+// Sticky CTAs: show after hero, hide while contact section is visible
+const hero=document.querySelector('.hero-layout'),contact=document.querySelector('#contact'),fl=document.querySelector('.wa-float'),mb=document.querySelector('.mobile-cta');
+let pastHero=false,atContact=false;const upd=()=>{const on=pastHero&&!atContact;fl.classList.toggle('is-hidden',!on);mb.classList.toggle('show',on)};
+if('IntersectionObserver' in window){new IntersectionObserver(([en])=>{pastHero=!en.isIntersecting;upd()}).observe(hero);new IntersectionObserver(([en])=>{atContact=en.isIntersecting;upd()},{threshold:.15}).observe(contact);
+// active nav link
+const links=[...document.querySelectorAll('header nav a')];const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('is-active',l.getAttribute('href')==='#'+en.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});links.forEach(l=>{const href=l.getAttribute('href');const s=href&&href.startsWith('#')?document.querySelector(href):null;if(s)io.observe(s)})}
+})();
+</script><script>(()=>{const d=document.querySelector('.service-menu');document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});})();</script><script src="/site.js" defer></script><script src="/commercial-reel.js" defer></script></body></html>

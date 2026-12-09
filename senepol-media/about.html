@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us — Creative Kaka</title>
+
+<meta content="#FFFFFF" name="theme-color"/>
+<meta content="website" property="og:type"/>
+
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: #FFFFFF;
+        color: #171717;
+        -webkit-font-smoothing: antialiased;
+      }
+    }
+    @keyframes infiniteMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: infiniteMarquee 42s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              50: '#FAF9F6',
+              100: '#FFFFFF',
+              200: '#E9E9F0',
+              300: '#D4D4CA',
+            },
+            accent: '#4338CA',
+            nearblack: '#171717',
+            charcoal: '#121214',
+            muted: '#525252',
+            subtle: '#737373',
+          },
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style>
+:root{--paper:#ffffff;--ink:#171717;--blue:#4338ca}html{scroll-padding-top:100px}body{overflow-x:hidden}section{position:relative}header a:first-child{letter-spacing:-.055em;font-weight:700}.hero-layout{display:grid;grid-template-columns: minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:24px}.hero-art{max-width:440px;width:100%;justify-self:end}.hero-art svg{width:100%;height:auto}.hero-layout h1{letter-spacing:-.06em}.portfolio-controls{display:flex;gap:7px;align-items:center}.portfolio-controls button{width:34px;height:34px;border:1px solid #d4d4ca;background:transparent;color:var(--ink);font-size:17px;cursor:pointer}.portfolio-controls button:hover{background:var(--ink);color:white}#work>div:first-child{gap:10px;align-items:center}#work>div:first-child>span:nth-child(2){margin-left:auto}#work>div:nth-child(2){overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(to right,transparent,black 3%,black 97%,transparent)}#work>div:nth-child(2)::-webkit-scrollbar{display:none}.marquee-track{animation:none!important;padding:0 0 0 24px;gap:20px}.portfolio-art{width:clamp(230px,23vw,340px);border-radius:3px;cursor:zoom-in;isolation:isolate;box-shadow:0 3px 14px #17171712}.portfolio-art img{filter:saturate(.88) contrast(1.04)}.portfolio-art [class*="bg-gradient"]{background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.68) 100%)}.portfolio-art[data-style="poster"] h4{font-size:clamp(20px,2vw,31px);line-height:1.05;letter-spacing:-.045em;max-width:95%;font-weight:600}.portfolio-art[data-style="film"] h4{font-size:18px;letter-spacing:-.025em}.portfolio-art[data-style="film"]:after{content:"";position:absolute;top:12px;bottom:12px;left:12px;right:12px;border:1px solid #ffffff50;pointer-events:none}.service-title{display:flex;gap:15px;align-items:center}.service-mark{color:var(--blue);font-size:24px}.process-mark{font-size:28px;color:var(--blue);display:block;margin-bottom:18px}#approach .grid-cols-2>div{position:relative;padding-top:15px;border-top:2px solid #d4d4ca}#approach .grid-cols-2>div:before{content:"";position:absolute;top:-5px;left:0;width:8px;height:8px;background:var(--blue);border-radius:50%}.phase-line{height:3px;background:#e9e9f0;margin-top:22px}.phase-line i{display:block;height:100%;background:var(--blue)}#pricing .bg-white{box-shadow:0 12px 42px #17171708}#pricing .line-through+span{color:var(--blue);letter-spacing:-.045em}#pricing .flex.items-baseline{flex-wrap:wrap}#portfolio-dialog{border:0;background:#121214;color:white;padding:0;max-width:min(90vw,540px);max-height:90vh}#portfolio-dialog::backdrop{background:#000b}#portfolio-dialog img{max-height:78vh;width:100%;object-fit:contain}#portfolio-dialog button{position:absolute;right:10px;top:10px;background:white;color:black;width:36px;height:36px;border:0;font-size:24px;cursor:pointer}#portfolio-dialog p{padding:12px 18px;font-size:13px}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--blue);outline-offset:3px}@media(max-width:767px){.hero-layout{grid-template-columns:1fr}.hero-art{display:none}.portfolio-art{width:245px}#work>div:first-child{flex-wrap:wrap}#work>div:nth-child(2){mask-image:none}.service-title{gap:10px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style><style>@media(max-width:767px){header>div{height:auto!important;min-height:70px;flex-wrap:wrap;padding-top:15px;padding-bottom:12px;gap:12px}header nav.mobile-nav{display:flex!important;order:3;width:100%;overflow-x:auto;gap:18px;font-size:12px;white-space:nowrap;margin:0}header nav.mobile-nav a{margin:0!important}}</style><style>
+.creative-v3{background:#d9d9d4;isolation:isolate}.creative-v3 img{filter:saturate(.94) contrast(1.05);transition:transform .65s}.creative-v3:hover img{transform:scale(1.04)}.creative-shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,#101b21cc 100%)}.creative-copy{position:absolute;left:8%;right:8%;bottom:7%;color:white}.creative-copy>span:first-child{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}.creative-copy h4{font-size:clamp(24px,2.5vw,37px)!important;line-height:1.02!important;letter-spacing:-.04em;margin:10px 0;font-weight:700!important}.creative-copy p{font-size:12px;line-height:1.5}.creative-cta{display:inline-block;margin-top:18px;padding:8px 12px;background:#fff;color:#171717;font-size:10px;font-weight:700}.design-2 .creative-copy{background:#f5ead8;color:#18242a;bottom:0;left:0;right:0;padding:7%}.design-2 .creative-shade{background:none}.design-2 .creative-cta{background:#18242a;color:white}.design-4 .creative-copy{top:7%;bottom:auto;color:white}.design-4 .creative-shade{background:linear-gradient(180deg,#103b4ca0,transparent 80%)}.design-4 .creative-copy h4{font-family:Georgia,serif;font-weight:400!important}.creative-v3[data-style=film] .creative-copy h4{font-size:22px!important;font-weight:500!important}.film-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:53px;height:53px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:50%;background:#0004;color:white;backdrop-filter:blur(4px)}.portfolio-art[data-style=film]:after{display:none}.journey-steps{position:relative}.journey-steps>div{padding-right:8px}.journey-detail{font-size:11px;color:#4338ca;line-height:1.5;padding-top:10px}.feedback-loop{margin:28px 0 0;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px dashed #4338ca;border-top:none;color:#4338ca;text-align:center}.feedback-loop strong{font-size:13px;font-weight:600}.feedback-loop small,.sales-lane small{display:block;font-size:11px;color:#525252;margin-top:4px}.sales-lane{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px;background:#eeeee8;border-left:2px solid #4338ca}.sales-lane strong{font-size:14px}.sales-flow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:11px}.sales-flow span{background:white;padding:7px 9px}.sales-flow i{color:#4338ca;font-style:normal}@media(min-width:768px){.journey-steps>div:not(:last-child):after{content:'→';position:absolute;right:-17px;top:30px;color:#4338ca;font-size:18px}}@media(max-width:767px){.journey-steps{display:grid!important;grid-template-columns:1fr!important;gap:20px!important}.journey-steps>div{border-top:0!important;border-left:2px solid #d4d4ca;padding:0 0 12px 18px!important}.journey-steps>div:before{left:-5px!important;top:0!important}.sales-lane{align-items:flex-start;flex-direction:column}.feedback-loop{padding:12px 6px}.creative-copy h4{font-size:27px!important}}
+</style><style> .tools-strip{padding:36px 0 42px;border-bottom:1px solid #e9e9f0;overflow:hidden}.tools-window{overflow:hidden;margin-top:26px}.tools-track{display:flex;width:max-content;animation:tools-scroll 38s linear infinite}.tools-set{display:flex;align-items:center;gap:55px;padding-right:55px}.tool-wordmark{display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:20px;font-weight:650;letter-spacing:-.045em;color:#383838}.tool-wordmark .material-symbols-outlined{font-size:23px;color:#4338ca}.tools-window:hover .tools-track,.tools-window:focus-within .tools-track{animation-play-state:paused}@keyframes tools-scroll{to{transform:translateX(-50%)}}.method-system{border-top:1px solid #d9d9d2;padding-top:32px}.method-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:25px}.method-node{position:relative;padding-top:17px;border-top:2px solid #4338ca}.method-node:not(:last-child):after{content:'→';position:absolute;right:-20px;top:-15px;background:#ffffff;color:#4338ca;font-size:19px}.method-node>.material-symbols-outlined{font-size:26px;color:#4338ca;margin-bottom:14px}.method-node h3{font-size:17px;font-weight:650;letter-spacing:-.03em}.method-node p{font-size:13px;color:#525252;line-height:1.65;margin-top:8px}.method-return{display:flex;align-items:center;gap:14px;border-bottom:1px solid #d9d9d2;padding:24px 0;color:#4338ca}.method-return>span{font-size:30px}.method-return p{font-size:14px;font-weight:600}.method-return small{display:block;color:#737373;font-size:12px;font-weight:400;margin-top:4px}.sales-editorial{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;margin-top:44px;padding:36px;background:#efefe9}.sales-eyebrow{font-size:12px;color:#737373;text-transform:uppercase;letter-spacing:.14em}.sales-editorial h3{font-size:27px;line-height:1.25;letter-spacing:-.04em;font-weight:600;margin:12px 0}.sales-editorial p{font-size:14px;color:#525252;line-height:1.7}.sales-pipeline>div{display:flex;gap:15px;padding:14px 0;border-bottom:1px solid #d4d4ca}.sales-pipeline>div:last-child{border:0}.sales-pipeline .material-symbols-outlined{color:#4338ca}.sales-pipeline strong{color:#171717;font-weight:600}.sales-pipeline small{display:block;font-size:12px;margin-top:3px}@media(max-width:767px){.method-path{grid-template-columns:1fr;gap:22px;border-left:2px solid #4338ca;padding-left:22px}.method-node{border:0;padding-top:0}.method-node:not(:last-child):after{content:'↓';left:-31px;right:auto;top:0}.sales-editorial{grid-template-columns:1fr;gap:20px;padding:24px}.tool-wordmark{font-size:17px}.tools-set{gap:32px;padding-right:32px}}@media(prefers-reduced-motion:reduce){.tools-track{animation:none}.tools-window{overflow-x:auto}}</style><style>
+.integration-logo{width:32px;height:32px;object-fit:contain;flex-shrink:0}.tool-wordmark{gap:12px!important;color:#171717!important}.journey6{border-top:1px solid #deded6;border-bottom:1px solid #deded6;padding:36px 0}.journey-layout{display:grid;grid-template-columns:1fr 34px 1.65fr 34px 1fr;align-items:center;gap:10px}.journey6 h3{font-size:23px;letter-spacing:-.045em;font-weight:600;margin:10px 0}.journey6 p{font-size:13px;line-height:1.65;color:#525252}.j-kicker{font-size:11px;color:#737373;letter-spacing:.09em;text-transform:uppercase}.journey-source,.journey-outcome{padding:14px 0}.journey-sales{padding:30px;background:#fff;border:1px solid #e0e0d9}.j-platforms{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}.j-platforms span{font-size:11px;border:1px solid #ddd;padding:6px 8px}.j-arrow,.j-connector{color:#4338ca;font-size:24px;text-align:center}.j-arrow{text-align:left;margin:14px 0}.j-mini{font-size:11px;color:#525252;margin-top:18px;display:flex;align-items:center;gap:7px}.j-mini .material-symbols-outlined{font-size:18px;color:#4338ca}.pipeline6{margin:25px 0 20px 7px;border-left:1px solid #c1cbe9;padding-left:22px}.pipeline6>div{position:relative;padding:0 0 21px}.pipeline6>div:last-child{padding-bottom:0}.pipeline6 i{position:absolute;width:9px;height:9px;border:2px solid #4338ca;background:white;border-radius:50%;left:-27px;top:5px}.pipeline6>div:last-child i{background:#4338ca}.pipeline6 strong,.j-feedback strong{display:block;font-size:14px;font-weight:600}.pipeline6 small,.j-feedback small{display:block;color:#606060;font-size:12px;line-height:1.5;margin-top:4px}.j-sales-note{border-top:1px solid #e9e9f0;padding-top:14px;font-size:11px;color:#606060}.journey-outcome svg{width:100%;max-width:220px;margin-top:22px}.j-feedback{border-top:1px dashed #a3b3eb;margin-top:28px;padding:18px 0 0;display:flex;align-items:center;justify-content:center;gap:16px}.j-feedback>span{font-size:34px;color:#4338ca}.j-feedback strong{color:#4338ca}@media(max-width:850px){.journey-layout{grid-template-columns:1fr;gap:12px}.j-connector{transform:rotate(90deg)}.journey-source,.journey-outcome{padding:12px 0}.journey-sales{padding:22px}.j-feedback{justify-content:flex-start}}</style>
+<style>
+/* ===== Stage 7: Enquiry → Booking flow ===== */
+.flow7{margin-top:8px}
+.flow7-stages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr 1.45fr 1fr;gap:34px;align-items:stretch}
+.flow7-card{position:relative;background:#fff;border:1px solid #e0e0d9;border-radius:6px;padding:26px 24px;display:flex;flex-direction:column;box-shadow:0 10px 30px #1717170a;transition:transform .25s,box-shadow .25s,border-color .25s}
+.flow7-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #17171714;border-color:#c1cbe9}
+.flow7-card:not(:last-child)::after{content:'→';position:absolute;right:-30px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:#4338ca;color:#fff;display:grid;place-items:center;font-size:14px;z-index:2;box-shadow:0 0 0 5px #ffffff}
+.flow7-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.flow7-num{font-family:ui-monospace,monospace;font-size:13px;font-weight:700;color:#4338ca}
+.flow7-tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#737373;font-weight:600;text-align:right}
+.flow7-icon{font-size:30px;color:#4338ca;width:52px;height:52px;display:grid;place-items:center;background:#eef1fd;border-radius:50%;margin-bottom:16px}
+.flow7-card h3{font-size:22px;font-weight:650;letter-spacing:-.04em;color:#171717}
+.flow7-card p{font-size:13.5px;line-height:1.65;color:#525252;margin-top:8px}
+.flow7-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.flow7-chips span{font-size:11px;font-weight:600;padding:6px 9px;background:#f4f4ef;border:1px solid #e9e9f0;border-radius:3px;color:#383838}
+.flow7-chart{width:100%;max-width:200px;margin-top:16px}
+.flow7-crm{background:#121214;border-color:#121214;color:#fff;box-shadow:0 22px 50px #12121430}
+.flow7-crm:hover{border-color:#4338ca}
+.flow7-crm h3{color:#fff}.flow7-crm p{color:#a8a8a8}.flow7-crm .flow7-tag{color:#9aa8e8}.flow7-crm .flow7-num{color:#7d93ff}
+.flow7-crm .flow7-icon{background:#4338ca;color:#fff}
+.flow7-pipe{margin:20px 0 4px 6px;border-left:1px dashed #3d4a7a;padding-left:22px;display:grid;gap:16px}
+.flow7-pipe>div{position:relative}
+.flow7-pipe i{position:absolute;left:-28px;top:4px;width:11px;height:11px;border-radius:50%;background:#121214;border:2px solid #7d93ff}
+.flow7-pipe .is-won i{background:#4338ca;border-color:#4338ca;box-shadow:0 0 0 4px #4338ca4d}
+.flow7-pipe strong{display:block;font-size:14px;font-weight:600;color:#fff}
+.flow7-pipe small{display:block;font-size:12px;color:#9a9a9a;margin-top:2px}
+.flow7-pipe .is-won strong{color:#9fb1ff}
+.flow7-crm .flow7-note{margin-top:auto;padding-top:16px;border-top:1px solid #2a2a30;font-size:11.5px;color:#8a8a8a}
+.flow7-loop{position:relative;height:118px}
+.flow7-loop-line{position:absolute;left:11%;right:11%;top:0;height:58px;border:2px dashed #4338ca;border-top:0;border-radius:0 0 22px 22px}
+.flow7-loop-line::before{content:'';position:absolute;left:-8px;top:-4px;border:7px solid transparent;border-bottom:11px solid #4338ca;border-top:0}
+.flow7-loop-line::after{content:'';position:absolute;right:-6px;top:-5px;width:10px;height:10px;border-radius:50%;background:#4338ca}
+.flow7-loop-label{position:absolute;left:50%;top:58px;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;background:#4338ca;color:#fff;padding:14px 22px;border-radius:6px;width:min(720px,80%);box-shadow:0 14px 34px #4338ca40}
+.flow7-loop-label>span{font-size:30px;animation:spin7 6s linear infinite}
+.flow7-loop-label strong{display:block;font-size:15px;font-weight:650}
+.flow7-loop-label small{display:block;font-size:12px;line-height:1.5;color:#dfe5ff;margin-top:3px}
+@keyframes spin7{to{transform:rotate(-360deg)}}
+.flow7-metrics{margin-top:22px;border:1px solid #e0e0d9;background:#fff;border-radius:6px;padding:22px 24px}
+.flow7-metrics-title{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#737373;font-weight:600;margin-bottom:16px}
+.flow7-metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.flow7-metrics-grid>div{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.flow7-metrics-grid span{grid-row:span 2;color:#4338ca;font-size:24px}
+.flow7-metrics-grid strong{font-size:14px;font-weight:650;color:#171717}
+.flow7-metrics-grid small{font-size:12px;color:#737373}
+@media(max-width:1100px){.flow7-stages{grid-template-columns:1fr 1fr;gap:26px}.flow7-card:not(:last-child)::after{display:none}.flow7-loop{height:auto;margin-top:18px}.flow7-loop-line{display:none}.flow7-loop-label{position:static;transform:none;width:100%}.flow7-metrics-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.flow7-stages{grid-template-columns:1fr;gap:30px}.flow7-card:not(:last-child)::after{display:grid;content:'↓';right:auto;left:50%;top:auto;bottom:-29px;transform:translateX(-50%)}.flow7-metrics-grid{grid-template-columns:1fr}.flow7-loop-label{align-items:flex-start;padding:16px}}
+@media(prefers-reduced-motion:reduce){.flow7-loop-label>span{animation:none}}
+
+/* ===== Stage 7: CRO components ===== */
+.btn-wa{display:inline-flex;align-items:center;gap:8px;border:1px solid #171717;color:#171717;padding:13px 20px;font-size:14px;font-weight:500;border-radius:2px;transition:.2s}
+.btn-wa:hover{background:#171717;color:#fff}
+.btn-wa svg{width:17px;height:17px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:#525252}
+.hero-trust span{display:inline-flex;align-items:center;gap:6px}
+.hero-trust .material-symbols-outlined{font-size:18px;color:#4338ca}
+.hero-fit{margin-top:22px;font-size:12px;color:#737373;letter-spacing:.02em}
+.hero-fit b{color:#171717;font-weight:600}
+.pain7{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.pain7>div{background:#fff;border:1px solid #e9e9f0;border-radius:6px;padding:26px}
+.pain7 .material-symbols-outlined{color:#c2410c;font-size:26px;margin-bottom:12px;display:block}
+.pain7 h3{font-size:18px;font-weight:600;letter-spacing:-.03em;color:#171717}
+.pain7 p{font-size:14px;line-height:1.65;color:#525252;margin-top:8px}
+.pain7-answer{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:22px 26px;border-left:3px solid #4338ca;background:#eef1fd;border-radius:0 6px 6px 0}
+.pain7-answer p{font-size:16px;font-weight:600;color:#171717;letter-spacing:-.02em}
+.pain7-answer a{font-size:14px;font-weight:600;color:#4338ca;white-space:nowrap}
+.cta-band{background:#4338ca;color:#fff}
+.cta-band-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta-band h2{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;max-width:640px}
+.cta-band p{color:#dfe5ff;margin-top:10px;font-size:15px;max-width:600px;line-height:1.6}
+.cta-band .cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.cta-band .btn-light{background:#fff;color:#171717;padding:14px 24px;font-size:14px;font-weight:600;border-radius:2px;transition:.2s}
+.cta-band .btn-light:hover{background:#171717;color:#fff}
+.cta-band .btn-ghost{border:1px solid #ffffff90;color:#fff;padding:14px 22px;font-size:14px;font-weight:500;border-radius:2px;transition:.2s}
+.cta-band .btn-ghost:hover{background:#ffffff1f}
+.price-avg{display:block;font-size:13px;color:#525252;margin-top:6px}
+.price-avg b{color:#4338ca}
+.trust-list{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12px;color:#525252;margin-top:12px}
+.trust-list span{display:inline-flex;align-items:center;gap:5px}
+.trust-list .material-symbols-outlined{font-size:16px;color:#4338ca}
+.next-steps{margin-top:36px;display:grid;gap:16px}
+.next-steps>div{display:flex;gap:14px;align-items:flex-start}
+.next-steps b{flex-shrink:0;width:28px;height:28px;border-radius:50%;border:1px solid #4338ca;color:#9fb1ff;display:grid;place-items:center;font-size:12px;font-weight:600}
+.next-steps p{font-size:14px;color:#d6d3d1;line-height:1.55}
+.next-steps small{display:block;color:#8a8a8a;font-size:12px}
+.form-success{display:none;padding:18px;background:#1d2340;border:1px solid #4338ca;border-radius:3px}
+.form-success.show{display:block}
+.form-success strong{display:block;color:#fff;font-size:15px}
+.form-success p{color:#c7cdf0;font-size:13px;margin-top:6px;line-height:1.55}
+.form-success a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#25d366;color:#0b2b17;font-weight:700;font-size:13px;padding:10px 16px;border-radius:2px}
+.form-micro{font-size:11.5px;color:#8a8a8a;margin-top:10px;display:flex;align-items:center;gap:6px}
+.form-micro .material-symbols-outlined{font-size:15px}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px #0003;transition:transform .2s,opacity .3s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:28px;height:28px}
+.wa-float.is-hidden{opacity:0;pointer-events:none}
+.mobile-cta{display:none}
+@media(max-width:767px){
+.wa-float{display:none}
+.mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fffffff2;backdrop-filter:blur(8px);border-top:1px solid #e9e9f0;transform:translateY(110%);transition:transform .3s}
+.mobile-cta.show{transform:none}
+.mobile-cta a{flex:1;text-align:center;padding:12px 8px;font-size:13px;font-weight:600;border-radius:2px}
+.mobile-cta .m-primary{background:#4338ca;color:#fff}
+.mobile-cta .m-wa{background:#25d366;color:#0b2b17}
+body{padding-bottom:0}
+.pain7{grid-template-columns:1fr}
+.cta-band .cta-actions{width:100%}.cta-band .cta-actions a{flex:1;text-align:center}
+}
+header nav a.is-active{color:#171717}
+.mobile-cta a,.wa-float,.btn-wa,.cta-band a,.form-success a,.pain7-answer a{text-decoration:none}
+</style><style>.service-menu{position:relative;display:inline-block}.service-menu summary{cursor:pointer;display:flex;align-items:center;gap:5px;white-space:nowrap}.service-menu summary:hover{color:#171717}.service-menu-panel{position:absolute;top:100%;left:0;min-width:190px;padding:8px;background:#ffffff;border:1px solid #e9e9f0;box-shadow:0 12px 30px #17171715;z-index:100}.service-menu-panel a{display:block;padding:12px!important;white-space:nowrap;letter-spacing:normal!important;font-weight:500!important}.service-menu-panel a:hover,.service-menu-panel a[aria-current=page]{background:#eef1fd;color:#4338ca}@media(max-width:767px){header nav.mobile-nav{overflow:visible;flex-wrap:wrap}.service-menu-panel{left:0}}</style><meta name="description" content="Meet Prasoon Gautam and Raj Yadav: performance marketing, brand strategy and media production at Creative Kaka.">
+<style>
+.home-wrap{max-width:1360px;margin:auto;padding-left:48px;padding-right:48px}.home-section{padding-top:96px;padding-bottom:96px;border-bottom:1px solid #e9e9f0}.eyebrow{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#737373;margin-bottom:24px}.home-hero{padding-top:104px;padding-bottom:92px;grid-template-columns:1.35fr 1fr;gap:72px}.home-hero h1{font-size:clamp(40px,4.5vw,66px);font-weight:500;line-height:1.08;letter-spacing:-.06em}.home-hero h1 span{color:#4338ca}.home-intro{max-width:610px;font-size:18px;line-height:1.8;color:#525252;margin-top:28px}.home-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.home-button{display:inline-flex;justify-content:center;align-items:center;padding:14px 22px;font-size:14px;font-weight:600;background:#4338ca;color:white;border:1px solid #4338ca;border-radius:2px;transition:background .2s}.home-button:hover{background:#171717;border-color:#171717}.home-button.secondary{background:transparent;color:#171717;border-color:#d4d4ca}.home-button.secondary:hover{background:#efefe9}.home-system{padding:30px;background:#efefe9;border:1px solid #deded6}.system-top{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#737373;letter-spacing:.1em}.system-top span:last-child{color:#4338ca}.system-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.system-tile{padding:24px 16px;background:#fff;border:1px solid #deded6}.system-tile .material-symbols-outlined{display:block;font-size:30px;color:#4338ca;margin-bottom:18px}.system-tile strong{font-size:17px;font-weight:600}.system-tile small{display:block;color:#737373;font-size:12px;margin-top:7px}.system-line{width:1px;height:28px;background:#4338ca;margin:auto}.system-center{text-align:center;background:#4338ca;color:white;padding:24px 12px}.system-center strong{display:block;font-size:19px;font-weight:500;letter-spacing:-.03em}.system-center small{display:block;font-size:12px;color:#dfe5ff;margin-top:8px}.system-outcome{display:flex;justify-content:space-around;gap:12px;font-size:14px;font-weight:600;background:#fff;border:1px solid #deded6;padding:18px}.home-heading{font-size:clamp(30px,3.2vw,44px);font-weight:500;line-height:1.15;letter-spacing:-.045em}.section-top{display:flex;justify-content:space-between;gap:36px;align-items:end;margin-bottom:44px}.section-top p{max-width:410px;color:#525252;font-size:16px;line-height:1.7}.industry-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.industry-card{background:#fff;border:1px solid #e9e9f0;padding:36px;display:flex;flex-direction:column;align-items:start}.industry-card>.material-symbols-outlined{font-size:36px;color:#4338ca;margin-bottom:32px}.industry-card h3{font-size:30px;letter-spacing:-.04em;font-weight:500}.industry-card p{font-size:16px;line-height:1.75;color:#525252;margin:16px 0 24px}.industry-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}.industry-tags span{border:1px solid #e9e9f0;font-size:12px;color:#525252;padding:6px 10px}.industry-card .home-button{margin-top:auto}.home-capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}.home-capability{padding:28px 0;border-top:1px solid #d4d4ca}.home-capability .material-symbols-outlined{color:#4338ca;font-size:26px}.home-capability h3{font-size:20px;font-weight:500;letter-spacing:-.03em;margin:16px 0 10px}.home-capability p{font-size:15px;color:#525252;line-height:1.8}.home-method{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}.home-method article{border-top:2px solid #4338ca;padding-top:22px}.home-method h3{font-size:19px;font-weight:600;letter-spacing:-.03em}.home-method p{font-size:15px;color:#525252;line-height:1.8;margin-top:12px}.home-note{margin-top:32px;padding:20px 24px;background:#eef1fd;color:#4338ca;font-size:15px;line-height:1.7}.home-about{display:grid;grid-template-columns:1fr 1fr;gap:80px}.home-about p{color:#525252;font-size:17px;line-height:1.9}.home-about p+p{margin-top:18px}
+@media(max-width:1000px){.home-hero{grid-template-columns:1fr;gap:40px}.home-system{max-width:600px;width:100%}.home-method{grid-template-columns:1fr 1fr}.home-capabilities{grid-template-columns:1fr 1fr}.section-top{align-items:start;flex-direction:column;gap:20px}.home-about{gap:36px}}
+@media(max-width:767px){.home-wrap{padding-left:24px;padding-right:24px}.home-section{padding-top:64px;padding-bottom:64px}.home-hero{padding-top:64px;padding-bottom:56px}.industry-grid,.home-about{grid-template-columns:1fr}.industry-card{padding:28px}.home-hero h1{font-size:42px}.home-system{padding:20px}.home-intro{font-size:17px}.home-capabilities,.home-method{grid-template-columns:1fr}.home-actions a{flex:1}.system-tile{padding:20px 12px}.system-tile strong{font-size:15px}}
+</style><link rel="stylesheet" href="/site.css"/><link rel="stylesheet" href="/royal.css"/><link rel="stylesheet" href="/about.css"><link rel="canonical" href="https://creativekaka.com/about"><link rel="stylesheet" href="/legal.css"><style>.footer-fit{margin-top:6px;font-size:13px;opacity:.75}.focus-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#4338ca;background:#eef1fd;padding:5px 9px;border-radius:3px;margin-bottom:10px}</style><link rel="icon" type="image/png" href="/assets/creative-kaka-favicon.png?v=1"></head><body class="about-page"><header class="site-header"><div class="nav-shell"><a class="brand" href="/" aria-label="Creative Kaka home">Creative Kaka</a><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/">Home</a><details class="service-menu"><summary>Services</summary><div class="service-menu-panel"><a href="/travel" >Tours &amp; Travel</a><a href="/real-estate" >Real Estate</a><a href="/media-production">Media Production</a></div></details><a href="/media-production">Media Production</a><a href="/about" aria-current="page">About Us</a><a class="nav-cta mobile-nav-contact" href="#contact">Talk to Us</a></nav><a class="nav-cta" href="#contact">Talk to Us</a><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button></div></header><main id="home" class="about-content">
+<div class="wrap"><div class="intro hero-layout"><p class="eyebrow">About us / Creative Kaka</p><h1>Creative thinking.<br>Commercial <span class="blue">focus.</span></h1><p class="lead">We bring brand storytelling, media production and performance marketing together. One team to shape how your business is seen, and how it grows.</p><p>Our focus is simple: help businesses attract relevant enquiries and turn them into meaningful opportunities, whether that means a consultation, an appointment, a site visit or a booking.</p></div></div>
+<section id="people"><div class="wrap"><p class="eyebrow">Our leadership</p><h2>Experience that shapes the work.</h2><div class="people"><article class="person raj-profile"><div class="portrait"><img src="/assets/raj-yadav-portrait.png" alt="Raj Yadav" loading="lazy"></div><div class="bio"><h3>Raj Yadav</h3><p class="role">CEO</p><p>With over 20 years of experience in branding and video production, Raj brings a seasoned eye to the way brands look, sound and tell their stories.</p><p>His expertise spans content strategy, visual direction and production: deciding what a brand should say, how the idea should be designed and how it translates to the screen.</p><p>From an early concept to the final creative, he connects the message with the craft, helping businesses build a clear, consistent and memorable presence.</p></div></article><article class="person prasoon-profile"><div class="portrait"><img src="/assets/prasoon-gautam.png" alt="Prasoon Gautam" loading="lazy"></div><div class="bio"><h3>Prasoon Gautam</h3><p class="role">Co-founder (CTO)</p><p>Working in digital marketing since mid-2020, Prasoon brings 6+ years of experience to performance marketing. He focuses on customer acquisition for service-based businesses across India and international markets.</p><p>His work brings together paid media, creative strategy, conversion-focused websites and lead measurement, with approximately two years of sector-specific experience in tour and travel marketing.</p><p>His approach prioritizes relevant enquiries, customer intent and the business outcomes that matter beyond the advertising dashboard.</p></div></article></div></div></section>
+<div class="wrap"><div class="stats"><div class="stat"><strong>6+</strong><span>Years of founder's marketing experience</span></div><div class="stat"><strong>20+</strong><span>Years of Raj’s branding &amp; production experience</span></div><div class="stat"><strong>10+</strong><span>European countries — market exposure</span></div></div></div>
+<section id="markets"><div class="wrap"><p class="eyebrow">02 / International exposure</p><h2>Different markets.<br>Different customer journeys.</h2><p class="lead">Experience across domestic and international campaigns, with an understanding that customer intent, messaging and conversion journeys vary across markets.</p><div class="markets"><div class="market">India<small>Domestic market</small></div><div class="market">United States<small>North America</small></div><div class="market">Canada<small>North America</small></div><div class="market">United Kingdom<small>Europe</small></div><div class="market">10+ European countries<small>Regional market exposure</small></div><div class="market">United Arab Emirates<small>Middle East</small></div><div class="market">Australia<small>Oceania</small></div></div></div></section>
+<section id="industries"><div class="wrap"><p class="eyebrow">03 / Industries we serve</p><h2>Three industries.<br>One focus: lead generation.</h2><p class="lead">We only work with businesses where the customer journey starts with an enquiry. Tour &amp; travel is our main focus.</p><div class="industry-grid"><article class="industry"><span class="num">01</span><h3>Tour &amp; Travel</h3><span class="focus-tag">Our main focus</span><p>Tour operators, travel agencies, destination specialists and holiday packages.</p><span class="sub">Travel enquiries · confirmed bookings</span></article><article class="industry"><span class="num">02</span><h3>Real Estate</h3><p>Residential projects, commercial property, plotted developments and industrial land.</p><span class="sub">Buyer enquiries · site visits</span></article><article class="industry"><span class="num">03</span><h3>Clinics</h3><p>Dental clinics, physiotherapy centres and hair clinics.</p><span class="sub">Patient enquiries · appointments</span></article></div></div></section>
+<section class="dark"><div class="wrap"><p class="eyebrow">04 / Our philosophy</p><p class="quote" style="color:inherit">The value of a lead is what happens after it.</p><p>We believe marketing should connect with the real customer journey. From the first enquiry to the sales conversation, the focus remains on relevance, intent and measurable business outcomes.</p></div></section><div class="wrap end" id="contact"><p class="eyebrow">05 / Let's connect</p><h2>Let's talk about<br>your next stage of growth<span class="blue">.</span></h2><p>For service businesses looking to build a more effective customer acquisition journey.</p><a class="btn" href="https://wa.me/917073059882">Message our team</a><a class="about-contact-secondary" href="https://wa.me/917073059882" target="_blank" rel="noopener">Talk on WhatsApp</a></div></main><footer class="site-footer"><div><a class="footer-brand" href="/">Creative Kaka</a><p>Paid media &amp; media production.</p><p class="footer-fit">We work with tour &amp; travel companies, real estate businesses and clinics.</p></div><div class="footer-links"><a href="/">Home</a><a href="/travel">Tours &amp; Travel</a><a href="/real-estate">Real Estate</a><a href="/media-production">Media Production</a><a href="/about">About Us</a><a href="/contact">Contact Us</a></div></footer><div class="legal-links" aria-label="Policies"><a href="/privacy-policy">Privacy Policy</a><a href="/cookie-policy">Cookies & Storage</a><a href="/terms-of-use">Terms of Use</a><a href="/disclaimer">Disclaimer</a><a href="/cancellation-refund-policy">Cancellation & Refunds</a><a href="/contact">Contact Creative Kaka</a></div>
+
+
+<a aria-label="Chat with Creative Kaka on WhatsApp" class="wa-float is-hidden" data-cta="float_whatsapp" href="https://wa.me/917073059882?text=Hi%20Creative%20Kaka%2C%20I%27d%20like%20to%20discuss%20ads%20for%20my%20business." rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"></path></svg></a>
+<div aria-label="Quick contact" class="mobile-cta"><a class="m-primary" data-cta="mobile_book_call" href="#contact">Book Free Call</a><a class="m-wa" data-cta="mobile_whatsapp" href="https://wa.me/917073059882?text=Hi%20Creative%20Kaka%2C%20I%27d%20like%20to%20discuss%20ads%20for%20my%20business." rel="noopener" target="_blank">WhatsApp</a></div>
+<script>
+/* Stage 7 CRO: CTA tracking, UTM capture, form → WhatsApp fallback, sticky CTAs, active nav */
+(()=>{
+window.dataLayer=window.dataLayer||[];
+const track=(event,data)=>{try{window.dataLayer.push(Object.assign({event},data||{}))}catch(e){}};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-cta]');if(a)track('cta_click',{cta_id:a.dataset.cta,cta_href:a.getAttribute('href')})});
+// UTM / click-id capture (persists for the session)
+const params=new URLSearchParams(location.search),keys=['utm_source','utm_medium','utm_campaign','utm_content','gclid','fbclid'];
+keys.forEach(k=>{let v=params.get(k);try{if(v)sessionStorage.setItem(k,v);else v=sessionStorage.getItem(k)}catch(e){}const el=document.getElementById(k);if(el&&v)el.value=v});
+// Sticky CTAs: show after hero, hide while contact section is visible
+const hero=document.querySelector('.hero-layout'),contact=document.querySelector('#contact'),fl=document.querySelector('.wa-float'),mb=document.querySelector('.mobile-cta');
+let pastHero=false,atContact=false;const upd=()=>{const on=pastHero&&!atContact;fl.classList.toggle('is-hidden',!on);mb.classList.toggle('show',on)};
+if('IntersectionObserver' in window){new IntersectionObserver(([en])=>{pastHero=!en.isIntersecting;upd()}).observe(hero);new IntersectionObserver(([en])=>{atContact=en.isIntersecting;upd()},{threshold:.15}).observe(contact);
+// active nav link
+const links=[...document.querySelectorAll('header nav a')];const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('is-active',l.getAttribute('href')==='#'+en.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});links.forEach(l=>{const href=l.getAttribute('href');const s=href&&href.startsWith('#')?document.querySelector(href):null;if(s)io.observe(s)})}
+})();
+</script><script>(()=>{const d=document.querySelector('.service-menu');document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});})();</script><script src="/site.js" defer></script></body></html>
