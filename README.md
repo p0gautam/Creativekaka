@@ -22,7 +22,7 @@ Open http://localhost:3001. The preview server supports clean URLs such as `/tra
 
 ## Backend status
 
-Supabase project: `creativekaka` (`cksuaxijtroccbknvimp`). Backend source is included, but the current frontend form handler has not yet been connected to the Supabase endpoint. Do not treat WhatsApp enquiry preparation as a saved database submission.
+Supabase project: `creativekaka` (`cksuaxijtroccbknvimp`). The four website enquiry forms submit to the `submit-enquiry` Edge Function. Success is displayed only after the backend confirms storage. WhatsApp remains optional. The private `enquiries` table is accessible to authorised administrators in the Supabase dashboard; public database reads and writes are denied. Requests are validated and limited to five per network address per ten minutes. Retries reuse a UUID to avoid duplicate records.
 
 Only a publishable application key is present in source. Never commit service-role keys or environment files.
 
