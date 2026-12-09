@@ -31,3 +31,15 @@ Only a publishable application key is present in source. Never commit service-ro
 Serve `senepol-media` as the website document root and configure extensionless routes to their matching HTML files. `serve.py` is a local preview server, not a production deployment service.
 
 Local backups, logs and process files are excluded from Git.
+
+## Private enquiry dashboard
+
+Open `/admin/` to sign in. Approved accounts are `raj@creativekaka.com` and `prasoon@creativekaka.com`. Passwords are provided separately in the local `.env.admin-credentials` file, excluded from Git and outside the public document root. These usernames do not provision email inboxes.
+
+The dashboard uses Supabase Auth and a database-managed `dashboard_admins` allowlist. RLS permits enquiry reads only for listed user IDs. Administrators have no enquiry write/delete permission. Do not grant allowlist write access to authenticated clients. Access tokens stay in memory; reloading or an expired session requires signing in again.
+
+Enquiries are newest-first with category filters, search, expandable details and automatic refresh every minute while the page is visible. Categories include Travel, Real Estate, Media Production, Clinics and General; additional business types appear automatically.
+
+Deployment: serve the `senepol-media` directory. `/admin/` must resolve to `admin/index.html`; the local preview handles this automatically. No private credentials are needed by the static hosting provider.
+
+Auth advisor note: Supabase reports leaked-password protection as disabled. The generated account passwords are unique random values. Project owners can enable the additional check in Auth settings: https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection
