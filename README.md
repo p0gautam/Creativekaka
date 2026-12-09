@@ -30,6 +30,8 @@ Only a publishable application key is present in source. Never commit service-ro
 
 ### Git-based static deployment
 
+For Hostinger's **Node.js** import flow, use preset **Other**, Node **24.x**, repository root `./`, build command `npm run build`, package manager `npm`, output directory `dist`, and entry file `server.mjs`. The entry file exists both at repository root and in the build output. `npm start` runs the server and respects the hosting-provided `PORT`. No environment secrets are needed on this host. Run `npm run test:hosting` after building to verify routes and private-file protection.
+
 - Framework / preset: **Static / Other**
 - Node version: **20 or newer**
 - Build command: `npm run build`

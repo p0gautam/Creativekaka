@@ -4,7 +4,9 @@
   "private": true,
   "description": "Creative Kaka website and private enquiry dashboard",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs",
+    "test:hosting": "node scripts/test-hosting.mjs"
   },
   "engines": { "node": ">=20" }
 }

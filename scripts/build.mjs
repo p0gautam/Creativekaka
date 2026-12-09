@@ -27,4 +27,5 @@ for (const file of await readdir(source)) {
     await writeFile(path.join(directory, 'index.html'), html);
   }
 }
-console.log('Static website built in dist/. Publish this directory only.');
+await cp(path.join(root, 'server.mjs'), path.join(output, 'server.mjs'));
+console.log('Website built in dist/. Node entry file: server.mjs.');
